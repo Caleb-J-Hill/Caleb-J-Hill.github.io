@@ -7,30 +7,43 @@ nav: true
 nav_order: 3
 ---
 
+## <span class="research-section-title">Papers Under Review</span>
+
+### 2026
+
+1. **Asymmetric Contests with Investment: Theory and Experiments**  
+   with Todd L. Cherry  
+   _Journal of Economic Behavior & Organization_, R&R, 2026.
+   <details class="abs-toggle">
+     <summary>ABS</summary>
+     <p>
+       Contests are central to the allocation of scarce resources, and preparation through investment is an important feature of these competitive environments. While theoretical models demonstrate that pre-contest investment can alter strategic balance, empirical evidence on behavior in asymmetric settings is limited. We develop a game-theoretic framework to examine how effort-cost asymmetry influences pre-contest investment, contest effort, and resulting success probabilities and payoffs. The model predicts that disadvantaged contestants can fully offset their cost handicap by investing more. We evaluate these predictions using a laboratory experiment with symmetric, low asymmetry, and high asymmetry treatment conditions. Contest effort substantially exceeds theoretical predictions in all treatments, while investment is close to prediction under symmetry and does not respond to asymmetry as predicted. Disadvantaged contestants invest well below the level required to offset their handicap, so their cost disadvantage persists, lowering their win probability and payoffs at high asymmetry. Aggregate dissipation also rises in highly imbalanced contests. These findings suggest that initial cost imbalances reinforce inequality in outcomes because investment by disadvantaged contestants is not enough to offset them.
+     </p>
+   </details>
+
+2. **Refundable Deposits in Voluntary Environmental Agreements with Heterogeneous Members**  
+   with Todd L. Cherry, Huu-Luat Do, and David M. McEvoy  
+   _Resource and Energy Economics_, R&R, 2026.
+   <details class="abs-toggle">
+     <summary>ABS</summary>
+     <p>
+       Voluntary agreements can promote sustainable practices, but enforcing compliance remains a key challenge, particularly when participants differ in their incentives to comply. We use a laboratory experiment to examine the effectiveness of refundable deposits as an enforcement mechanism in voluntary agreements with heterogeneous agents, using biodegradable fishing gear as the motivating application. We compare a baseline without an agreement to voluntary agreements with no deposits, partially deterrent deposits, and fully deterrent deposits. Agreements form only when a minimum participation threshold is met, and deposits are refunded upon compliance. We find a trade-off between participation and compliance: agreements without deposits form more frequently but generate low compliance and modest adoption. Partially deterrent deposits increase compliance only among participants for whom the deposit is sufficient to deter noncompliance. Fully deterrent deposits produce high compliance across participants and significantly greater overall adoption. Moving from partial to full deterrence does not reduce participation and is associated with higher participation by the members whose deposit becomes deterrent. The results demonstrate the importance of calibrating enforcement incentives to heterogeneous conditions when designing voluntary environmental agreements.
+     </p>
+   </details>
+
+---
+
 ## <span class="research-section-title">Working Papers</span>
 
 ### 2026
 
-1. **The voluntary adoption of biodegradable fishing gear: An experimental investigation of refundable deposits with heterogeneous agents**  
-   with Todd L. Cherry, Huu-Luat Do, and David M. McEvoy  
-   _Under Review, 2026._
-   <details class="abs-toggle">
-     <summary>ABS</summary>
-     <p>
-       Voluntary adoption of sustainable practices is essential for addressing environmental problems such as marine pollution and ghost fishing caused by abandoned, lost, or discarded fishing gear (ALDFG). Yet sustaining compliance within voluntary agreements remains a key challenge. This study uses laboratory experiments to assess refundable deposit mechanisms in voluntary agreements to adopt biodegradable fishing gear. Participants were assigned to one of four treatments: a baseline with no agreement, a no-deposit agreement, an agreement with partially deterrent deposits, and an agreement with fully deterrent deposits. Agreements formed only if a minimum participation threshold was met, and deposits were refunded only when members fulfilled their commitments. Results reveal a trade-off between participation and compliance: no-deposit agreements form more frequently but yield lower adoption. Deposit-refund mechanisms improve compliance and adoption, with the fully deterrent deposit treatment performing best, particularly among large players. These findings underscore the importance of incentive-compatible enforcement in designing effective voluntary environmental programs.
-     </p>
-   </details>
-   
+1. **Termination Shock as a Collective-Risk Social Dilemma: Experimental Evidence on the Phase-Out of Stratospheric Aerosol Injection**  
+   with Todd L. Cherry and David M. McEvoy  
+   _Working Paper_, 2026.
 
-2. **Asymmetric Contests with Investment: Theory and Experiments**  
-   with Todd L. Cherry  
-   _Under Review, 2026._
-   <details class="abs-toggle">
-     <summary>ABS</summary>
-     <p>
-       Contests are central to the allocation of scarce resources, and preparation through investment is an important feature of these competitive environments. While theoretical models demonstrate that pre-contest investment can alter strategic balance, empirical evidence on behavior in asymmetric settings is limited. We develop a game-theoretic framework to examine how first-stage cost asymmetry influences pre-contest investment, contest effort, and resulting success probabilities and payoffs. We evaluate these predictions using a laboratory experiment with symmetric, low asymmetry, and high asymmetry treatment conditions. Results indicate that behavior under symmetry aligns well with theoretical benchmarks. As cost asymmetry increases, strategic divergence between heterogenous contestants emerges through changes in contest effort rather than initial investment. Investment remains stable across treatments and roles, while effort rises for advantaged contestants but remains indistinguishable from baseline for disadvantaged contestants. Escalated effort from advantaged players combined with investment stability across roles drives outcome disparities higher under high asymmetry. These findings suggest that initial cost imbalances reinforce inequality in outcomes without altering structural investment.
-     </p>
-   </details>
+2. **Wildfire Clubs: Collective Risk Reduction Thresholds and Self-Financed Member Payments**  
+   with Todd L. Cherry and Daan van Soest  
+   _Working Paper_, 2026.
 
 ---
 

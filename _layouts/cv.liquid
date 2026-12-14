@@ -79,55 +79,60 @@ layout: default
 
     <article>
       <div class="cv">
+        {% comment %} Section headings, in the order they appear in assets/json/resume.json {% endcomment %}
+        {% assign headings = "basics:About|education:Education|publications:Papers Under Review|projects:Working Papers|presentations:Presentations|work:Research Experience|teaching:Teaching Experience|skills:Technical Skills|awards:Honors and Awards|volunteer:Service|references:References" | split: "|" %}
         {% for data in site.data.resume %}
-          {% if site.jsonresume and site.jsonresume.size > 0 %}
-            {% unless site.jsonresume contains data[0] %}
-              {% continue %}
-            {% endunless %}
-          {% endif %}
           {% if data[0] == 'meta' or data[1].size == 0 %} {% continue %} {% endif %}
+          {% assign heading = data[0] | capitalize %}
+          {% for h in headings %}
+            {% assign pair = h | split: ":" %}
+            {% if pair[0] == data[0] %}{% assign heading = pair[1] %}{% endif %}
+          {% endfor %}
           <a class="anchor" id="{{ data[0] }}"></a>
           <div class="card mt-3 p-3">
-            {% if data[0] == "basics" %}
-              <h3 class="card-title font-weight-medium">About</h3>
-            {% elsif data[0] == "projects" %}
-              <h3 class="card-title font-weight-medium">Working Papers</h3>
-            {% elsif data[0] == "work" %}
-              <h3 class="card-title font-weight-medium">Academic Appointments</h3>
-            {% elsif data[0] == "affiliations" %}
-              <h3 class="card-title font-weight-medium">Affiliations</h3>
-            {% else %}
-              <h3 class="card-title font-weight-medium">{{ data[0] | capitalize }}</h3>
-            {% endif %}
+            <h3 class="card-title font-weight-medium">{{ heading }}</h3>
             <div>
-              {% case data[0] %}
-                {% when 'basics' %}
-                  {% include resume/basics.liquid %}
-                {% when 'education' %}
-                  {% include resume/education.liquid %}
-                {% when 'work' %}
-                  {% include resume/work.liquid %}
-                {% when 'volunteer' %}
-                  {% include resume/volunteer.liquid %}
-                {% when 'projects' %}
-                  {% include resume/projects.liquid %}
-                {% when 'awards' %}
-                  {% include resume/awards.liquid %}
-                {% when 'skills' %}
-                  {% include resume/skills.liquid %}
-                {% when 'affiliations' %}
-                  {% include resume/affiliations.liquid %}
-                {% when 'publications' %}
-                  {% include resume/publications.liquid %}
-                {% when 'languages' %}
-                  {% include resume/languages.liquid %}
-                {% when 'interests' %}
-                  {% include resume/interests.liquid %}
-                {% when 'certificates' %}
-                  {% include resume/certificates.liquid %}
-                {% when 'references' %}
-                  {% include resume/references.liquid %}
-            {% endcase %}
+              {% if data[0] == 'basics' %}
+                {% include resume/basics.liquid %}
+              {% else %}
+                <ul class="card-text font-weight-light list-group list-group-flush">
+                  {% for content in data[1] %}
+                    <li class="list-group-item">
+                      <div class="row">
+                        {% if content.date %}
+                          <div class="col-xs-2 cl-sm-2 col-md-2 text-center date-column">
+                            <span class="badge font-weight-bold danger-color-dark align-middle" style="min-width: 75px; white-space: normal">{{ content.date }}</span>
+                            {% if content.location %}
+                              <p class="location"><i class="fa-solid fa-location-dot iconlocation"></i> {{ content.location }}</p>
+                            {% endif %}
+                          </div>
+                          <div class="col-xs-10 cl-sm-10 col-md-10 mt-2 mt-md-0">
+                        {% else %}
+                          <div class="col-12">
+                        {% endif %}
+                          <h6 class="title font-weight-bold ml-1 ml-md-4">
+                            {% if content.url %}
+                              <a href="{{ content.url }}" target="_blank" rel="noopener noreferrer">{{ content.title }}</a>
+                            {% else %}
+                              {{ content.title }}
+                            {% endif %}
+                          </h6>
+                          {% if content.subtitle %}
+                            <h6 class="ml-1 ml-md-4" style="font-size: 0.95rem">{{ content.subtitle }}</h6>
+                          {% endif %}
+                          {% if content.details and content.details.size > 0 %}
+                            <ul class="items">
+                              {% for item in content.details %}
+                                <li><span class="item">{{ item }}</span></li>
+                              {% endfor %}
+                            </ul>
+                          {% endif %}
+                        </div>
+                      </div>
+                    </li>
+                  {% endfor %}
+                </ul>
+              {% endif %}
             </div>
           </div>
         {% endfor %}

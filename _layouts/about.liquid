@@ -2,6 +2,15 @@
 layout: default
 ---
 <div class="post">
+  {% if page.banner %}
+    <img
+      src="{{ page.banner | prepend: 'assets/img/' | relative_url }}"
+      alt="{{ page.banner_alt | default: 'Banner photo' }}"
+      loading="eager"
+      class="z-depth-1"
+      style="display: block; width: 100%; height: 240px; object-fit: cover; object-position: center {{ page.banner_position | default: 'center' }}; border-radius: 6px; margin: 1rem 0 1.5rem;"
+    >
+  {% endif %}
   <header class="post-header">
     <h1 class="post-title">
       {% if site.title == 'blank' %}

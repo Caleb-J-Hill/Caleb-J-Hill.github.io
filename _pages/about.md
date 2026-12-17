@@ -2,7 +2,7 @@
 layout: about
 title: Home # This is the tab title you see
 permalink: /
-banner: #tetons_banner.jpg
+banner: 6C91E620-E166-4148-9ACE-D7C8AA71ED16_1_105_c.jpeg
 banner_alt: The Teton Range
 subtitle: <a href='https://www.uwyo.edu/economics/index.html'>UWyo</a> | chill40@uwyo.edu
 
